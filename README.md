@@ -1,47 +1,108 @@
-<div align="center">
-<img alt="Portfolio" src="https://github.com/dillionverma/portfolio/assets/16860528/57ffca81-3f0a-4425-b31d-094f61725455" width="90%">
-</div>
+# Mohammed Ajas Basha — Personal Portfolio
 
-# Portfolio [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdillionverma%2Fportfolio)
+This repository contains the source code for Mohammed Ajas Basha's personal professional portfolio. The site showcases his Computer Science & Engineering education, Cloud Computing background, technical skills, certifications, education, and selected hands-on projects.
 
-Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://magicui.design/), deployed on Vercel.
+## Portfolio Overview
 
-# Features
+The purpose of this portfolio is to present Mohammed's early-career technical profile clearly and accurately for Cloud, DevOps, IT Support, Systems Administration, Application Support, Technical Support, and related technical opportunities.
 
-- Setup only takes a few minutes by editing the [single config file](./src/data/resume.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Magic UI
-- Includes a blog
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+Current visible sections include:
 
-# Getting Started Locally
+- About
+- Skills
+- Projects
+- Certifications
+- Education
+- Contact
 
-1. Clone this repository to your local machine:
+Current projects highlighted in the portfolio:
 
-   ```bash
-   git clone https://github.com/dillionverma/portfolio
-   ```
+- **3-Tier Application Deployment on AWS**
+- **PhishNet — Cloud-Based Email & URL Phishing Detector**
+- **Jenkins Setup on CentOS / RHEL**
+- **AlgoViz — Algorithm & Data Structure Visualizer**
 
-2. Move to the cloned directory
+## Tech Stack
 
-   ```bash
-   cd portfolio
-   ```
+This project uses:
 
-3. Install dependencies:
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Magic UI
+- Framer Motion
+- MDX
+- pnpm
 
-   ```bash
-   pnpm install
-   ```
+## Getting Started Locally
 
-4. Start the local Server:
+Clone this repository:
 
-   ```bash
-   pnpm dev
-   ```
+```bash
+git clone https://github.com/2003Mohammed/Mohammed-s-Portfolio.git
+```
 
-5. Open the [Config file](./src/data/resume.tsx) and make changes
+Move into the project directory:
 
-# License
+```bash
+cd Mohammed-s-Portfolio
+```
 
-Licensed under the [MIT license](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md).
+Install dependencies:
+
+```bash
+pnpm install
+```
+
+Start the development server:
+
+```bash
+pnpm dev
+```
+
+The development site is available at:
+
+[http://localhost:3000](http://localhost:3000)
+
+## Development Commands
+
+- `pnpm dev` — runs the local development server.
+- `pnpm lint` — runs ESLint checks.
+- `pnpm lint:fix` — runs ESLint and applies automatic fixes where possible.
+- `pnpm build` — creates a production build.
+- `pnpm start` — starts the production server after a successful build.
+
+## Project Structure
+
+```text
+.
+├── content/        # MDX content files
+├── public/         # Static assets
+├── src/            # Application source code
+│   ├── app/        # Next.js App Router files
+│   ├── components/ # Reusable UI and section components
+│   ├── data/       # Portfolio data configuration
+│   └── lib/        # Shared utilities
+├── package.json    # Project scripts and dependencies
+└── README.md       # Project documentation
+```
+
+## Deployment
+
+The production deployment has not yet been finalized.
+
+No production URL is documented here until the portfolio is officially deployed and verified.
+
+## Attribution and License
+
+This project was originally based on an MIT-licensed Magic UI portfolio template and has been customized for Mohammed Ajas Basha's personal portfolio.
+
+See the local [`LICENSE`](./LICENSE) file for license details.
+
+## Contact
+
+- GitHub: [https://github.com/2003Mohammed](https://github.com/2003Mohammed)
+- LinkedIn: [https://linkedin.com/in/mohammeda2003](https://linkedin.com/in/mohammeda2003)
+- Email: [sammohammed2003@gmail.com](mailto:sammohammed2003@gmail.com)
