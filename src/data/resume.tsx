@@ -18,6 +18,7 @@ export const DATA = {
   summary:
     "Computer Science graduate with hands-on project experience in building cloud-based applications using AWS, Terraform, Docker, Kubernetes, and Jenkins. Developed serverless and containerized solutions through academic and personal projects while building strong foundations in Linux, networking, infrastructure automation, CI/CD, and cloud operations. Familiar with Infrastructure as Code (IaC), CI/CD pipelines, container orchestration, and system troubleshooting. Seeking an entry-level opportunity in Cloud Support, DevOps, IT Infrastructure, or Systems Administration.",
   avatarUrl: "/Formal Attire.jpg",
+  cvUrl: "/Mohammed_A Resume 2026.pdf",
   heroTechnologies: ["AWS", "Terraform", "Docker", "Kubernetes", "Jenkins", "Linux"],
   skills: [
     {
@@ -76,7 +77,6 @@ export const DATA = {
   education: [
     {
       school: "Lovely Professional University",
-      href: "https://drive.google.com/file/d/13CDJTSG-5yFEEcrCwUb-lFoMAfVvNPX4/view?usp=sharing",
       degree: "Bachelor of Technology (B.Tech) in Computer Science and Engineering",
       location: "Punjab, India",
       logoUrl: "/lpu-sae-india-collegiate-club-seeklogo.png",
