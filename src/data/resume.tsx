@@ -99,7 +99,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "/3 tier application on AWS EKS architecutre .png",
+      image: "/3-tier project architecture.png",
     },
     {
       title: "PhishNet – Cloud-Based Email & URL Phishing Detector",
