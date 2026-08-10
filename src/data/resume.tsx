@@ -17,7 +17,7 @@ export const DATA = {
   description: "Cloud & DevOps Engineer",
   summary:
     "Computer Science graduate with hands-on project experience in building cloud-based applications using AWS, Terraform, Docker, Kubernetes, and Jenkins. Developed serverless and containerized solutions through academic and personal projects while building strong foundations in Linux, networking, infrastructure automation, CI/CD, and cloud operations. Familiar with Infrastructure as Code (IaC), CI/CD pipelines, container orchestration, and system troubleshooting. Seeking an entry-level opportunity in Cloud Support, DevOps, IT Infrastructure, or Systems Administration.",
-  avatarUrl: "",
+  avatarUrl: "/Formal Attire.jpg",
   heroTechnologies: ["AWS", "Terraform", "Docker", "Kubernetes", "Jenkins", "Linux"],
   skills: [
     {
@@ -79,7 +79,7 @@ export const DATA = {
       href: "https://drive.google.com/file/d/13CDJTSG-5yFEEcrCwUb-lFoMAfVvNPX4/view?usp=sharing",
       degree: "Bachelor of Technology (B.Tech) in Computer Science and Engineering",
       location: "Punjab, India",
-      logoUrl: "",
+      logoUrl: "https://share.google/XzIjOTGn6N8pwOeGG",
       start: "July 2021",
       end: "July 2025",
     },
@@ -99,7 +99,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
+      image: "/3 tier application on AWS EKS architecutre .png",
     },
     {
       title: "PhishNet – Cloud-Based Email & URL Phishing Detector",
@@ -115,7 +115,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
+      image: "/Phisnet architecture.png",
     },
     {
       title: "Jenkins Setup on CentOS / RHEL",
@@ -147,7 +147,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
+      image: "/Screenshot 2026-05-30 140258.png",
     },
   ],
   certifications: [
