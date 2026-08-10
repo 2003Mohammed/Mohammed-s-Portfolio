@@ -79,7 +79,7 @@ export const DATA = {
       href: "https://drive.google.com/file/d/13CDJTSG-5yFEEcrCwUb-lFoMAfVvNPX4/view?usp=sharing",
       degree: "Bachelor of Technology (B.Tech) in Computer Science and Engineering",
       location: "Punjab, India",
-      logoUrl: "https://share.google/XzIjOTGn6N8pwOeGG",
+      logoUrl: "/lpu-sae-india-collegiate-club-seeklogo.png",
       start: "July 2021",
       end: "July 2025",
     },
@@ -131,7 +131,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
+      image: "/Configuring-the-build.png",
     },
     {
       title: "AlgoViz – Algorithm & Data Structure Visualizer",
