@@ -21,16 +21,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(DATA.url),
   title: {
     default: DATA.name,
     template: `%s | ${DATA.name}`,
   },
-  description: DATA.description,
+  description:
+    "Early-career Cloud & DevOps Engineer portfolio focused on AWS, Terraform, Docker, Kubernetes, Jenkins, Linux, cloud infrastructure, and hands-on projects.",
   openGraph: {
     title: `${DATA.name}`,
-    description: DATA.description,
-    url: DATA.url,
+    description:
+      "Early-career Cloud & DevOps Engineer portfolio focused on AWS, Terraform, Docker, Kubernetes, Jenkins, Linux, cloud infrastructure, and hands-on projects.",
     siteName: `${DATA.name}`,
     locale: "en_US",
     type: "website",
@@ -49,10 +49,8 @@ export const metadata: Metadata = {
   twitter: {
     title: `${DATA.name}`,
     card: "summary_large_image",
-  },
-  verification: {
-    google: "",
-    yandex: "",
+    description:
+      "Early-career Cloud & DevOps Engineer portfolio focused on AWS, Terraform, Docker, Kubernetes, Jenkins, Linux, cloud infrastructure, and hands-on projects.",
   },
 };
 
